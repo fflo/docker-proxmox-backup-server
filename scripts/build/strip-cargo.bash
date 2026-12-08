@@ -35,6 +35,10 @@ EOF
 
     # change `dh-cargo (>= 25),` to `dh-cargo`
     sed -i 's/dh-cargo\s*(>=.*)/dh-cargo/g' "$debian_control"
+
+    # drop `proxmox-enterprise-support-keyring,` (required since v4.2.4, but not built
+    # here and only ships the deactivated enterprise support keyrings)
+    sed -i '/^\s*proxmox-enterprise-support-keyring\b[^,]*,\s*$/d' "$debian_control"
     git -C "$package" add "$(realpath "$debian_control")" || true
   done < <(find "$package" -wholename '*/debian/control')
 
