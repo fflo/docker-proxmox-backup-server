@@ -1,5 +1,5 @@
-proxmox-backup bce28e9fd61111e422ce8c78da06405db5b387b1 # Tue Dec 1 03:17:21 2026 +0100
-proxmox cd1bb77a4bd944ee6af3877b954992e0ae0ff0b7 # Tue Dec 1 00:59:34 2026 +0100
+proxmox-backup 317a12f5f4e1d57dfeaffcc036442f3e84e82b53 # Wed Dec 16 14:39:13 2026 +0100
+proxmox 1879d69c11312364be4bec403f37c6cdaee56abd # Wed Dec 16 11:23:42 2026 +0100
 proxmox-fuse ac99ac97f7c2eb7ab9ee6ec3b41034e68b1eca7d # Thu Mar 12 09:54:24 2026 +0100
 pathpatterns 5323cbe49ae5d592eb8a3fa2e215550e83dd7fba # Thu Jul 31 14:09:48 2025 +0200
 pxar 091a8a382d0d6fc71025351fb35c51b1f3b0074d # Wed Mar 18 09:22:16 2026 +0100
